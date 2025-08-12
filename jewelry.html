@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Jewelry - Sanskruti's eCommerce Website</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            color: #c06e6e;
+            line-height: 1.6;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #c06e6e;
+            color: rgb(24, 23, 23);
+            padding: 20px 0;
+        }
+
+        header h1 {
+            text-align: center;
+            color: rgb(5, 5, 5);
+            font-size: 32px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #ff6347; /* Tomato color on hover */
+        }
+
+        /* Main Content Section */
+        main {
+            padding: 30px 20px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .category-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .category-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px #c06e6e;
+            width: 250px;
+            text-align: center;
+            padding: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .category-card:hover {
+            transform: scale(1.05);
+        }
+
+        .category-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .category-card p {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .category-card .price {
+            font-size: 16px;
+            font-weight: normal;
+            color: #ff6347; /* Tomato color for price */
+            margin-top: 10px;
+        }
+
+        .category-card a {
+            text-decoration: none;
+            color: inherit;
+        }
+/* Buy Now Button */
+.buy-now-btn {
+    display: inline-block;
+    background-color: white; /* Set background color to white */
+    color: #c06e6e; /* Set text color to match the theme */
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.buy-now-btn:hover {
+    background-color: #ff6347; /* Tomato color on hover */
+    color: white; /* Change text color to white when hovered */
+}
+
+
+        /* Footer Styles */
+        footer {
+            background-color: #c06e6e;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        footer a {
+            color: #ff6347;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: white;
+        }
+
+        .footer-content p {
+            margin: 10px 0;
+        }
+
+        @media (max-width: 768px) {
+            .category-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>Jewelry</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="mens.html">Men's</a></li>
+                <li><a href="womens.html">Women's</a></li>
+                <li><a href="electronics.html">Electronics</a></li>
+                <li><a href="perfume.html">Perfume</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="hot-offers.html">Hot Offers</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <h2>Jewelry Collection</h2>
+        <div class="category-container">
+            <!-- Necklaces -->
+            <div class="category-card">
+                <a href="#">
+                    <img src="assets/images/jwelery/neck1.jpg" alt="Necklace">
+                    <p>Necklace</p>
+                    <p class="price">₹529.99</p> <!-- Price for Necklace -->
+                    <a href="#" class="buy-now-btn">Buy Now</a> <!-- Buy Now Button -->
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="#">
+                    <img src="assets/images/jwelery/neck2.jpg" alt="Necklace">
+                    <p>Necklace</p>
+                    <p class="price">₹735.99</p> <!-- Price for Necklace -->
+                    <a href="#" class="buy-now-btn">Buy Now</a> <!-- Buy Now Button -->
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="#">
+                    <img src="assets/images/jwelery/neck3.jpg" alt="Necklace">
+                    <p>Necklace</p>
+                    <p class="price">₹940.00</p> <!-- Price for Necklace -->
+                    <a href="#" class="buy-now-btn">Buy Now</a> <!-- Buy Now Button -->
+                </a>
+            </div>
+
+            <!-- Bracelets -->
+            <div class="category-card">
+                <a href="#">
+                    <img src="assets/images/jwelery/brac1.jpg" alt="Bracelet">
+                    <p>Bracelet</p>
+                    <p class="price">₹324.99</p> <!-- Price for Bracelet -->
+                    <a href="#" class="buy-now-btn">Buy Now</a> <!-- Buy Now Button -->
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="#">
+                    <img src="assets/images/jwelery/brac2.jpg" alt="Bracelet">
+                    <p>Bracelet</p>
+                    <p class="price">₹628.99</p> <!-- Price for Bracelet -->
+                    <a href="#" class="buy-now-btn">Buy Now</a> <!-- Buy Now Button -->
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="#">
+                    <img src="assets/images/jwelery/brac3.jpg" alt="Bracelet">
+                    <p>Bracelet</p>
+                    <p class="price">₹922.50</p> <!-- Price for Bracelet -->
+                    <a href="#" class="buy-now-btn">Buy Now</a> <!-- Buy Now Button -->
+                </a>
+            </div>
+
+            <!-- Earrings -->
+            <div class="category-card">
+                <a href="#">
+                    <img src="assets/images/jwelery/ear1.jpg" alt="Earring">
+                    <p>Earring</p>
+                    <p class="price">₹919.99</p> <!-- Price for Earring -->
+                    <a href="#" class="buy-now-btn">Buy Now</a> <!-- Buy Now Button -->
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="#">
+                    <img src="assets/images/jwelery/ear2.jpg" alt="Earring">
+                    <p>Earring</p>
+                    <p class="price">₹422.99</p> <!-- Price for Earring -->
+                    <a href="#" class="buy-now-btn">Buy Now</a> <!-- Buy Now Button -->
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="#">
+                    <img src="assets/images/jwelery/ear3.jpg" alt="Earring">
+                    <p>Earring</p>
+                    <p class="price">₹925.00</p> <!-- Price for Earring -->
+                    <a href="#" class="buy-now-btn">Buy Now</a> <!-- Buy Now Button -->
+                </a>
+            </div>
+
+            <!-- Rings -->
+            <div class="category-card">
+                <a href="#">
+                    <img src="assets/images/jwelery/ring1.jpg" alt="Ring">
+                    <p>Ring</p>
+                    <p class="price">₹439.99</p> <!-- Price for Ring -->
+                    <a href="#" class="buy-now-btn">Buy Now</a> <!-- Buy Now Button -->
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="#">
+                    <img src="assets/images/jwelery/ring2.jpg" alt="Ring">
+                    <p>Ring</p>
+                    <p class="price">₹845.99</p> <!-- Price for Ring -->
+                    <a href="#" class="buy-now-btn">Buy Now</a> <!-- Buy Now Button -->
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="#">
+                    <img src="assets/images/jwelery/ring3.jpg" alt="Ring">
+                    <p>Ring</p>
+                    <p class="price">₹950.00</p> <!-- Price for Ring -->
+                    <a href="#" class="buy-now-btn">Buy Now</a> <!-- Buy Now Button -->
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; Sanskruti's eCommerce Website</p>
+    </footer>
+</body>
+</html>

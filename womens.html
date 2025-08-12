@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Women's Fashion -Sanskruti's eCommerce Website</title>
+    <style>
+        /* Additional styles for product cards and carousel */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #c06e6e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        h2, h3 {
+            text-align: center;
+            color: #c06e6e;
+            margin: 20px 0;
+        }
+        .carousel {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            margin: 20px auto;
+            max-width: 1200px; /* Limit the width of the carousel */
+        }
+        .carousel-inner {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+        .carousel-item {
+            min-width: 76%;
+            display: flex;
+            justify-content: space-around;
+            padding: 10px; 
+            box-sizing: border-box;/* Added padding for better spacing */
+        }
+        .carousel-controls {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+        }
+        .carousel-control-prev, .carousel-control-next {
+            background-color:#c06e6e;
+            color: white;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 50%;
+            transition: background-color 0.3s;
+        }
+        .carousel-control-prev:hover, .carousel-control-next:hover {
+            background-color: rgba(213, 159, 159, 0.8);
+        }
+        .product-card {
+            flex: 1 1 calc(30% - 20px); /* Adjusted for better spacing */
+            margin: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border: 1px solid #ddd;
+            padding: 16px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            background-color: white; /* Added background color */
+            transition: transform 0.3s;
+            height: 350px; /* Fixed height for uniformity */
+        }
+        .product-card img {
+            width: 100%;
+            height: 200px; /* Fixed height for images */
+            object-fit: cover; /* Ensures images cover the area without distortion */
+            border-radius: 8px;
+        }
+        .product-title {
+            font-size: 1.5rem;
+            margin: 10px 0;
+            text-align: center;
+        }
+        .product-price {
+            font-size: 1.2rem;
+            color: #ff8f9c;
+            margin: 8px 0;
+        }
+        .btn {
+            background-color: #ff8f9c;
+            border-radius: 20px;
+            text-align: center;
+            padding: .5rem;
+            color: white;
+            text-transform: capitalize;
+            font-size: 1.2rem;
+            cursor: pointer;
+            margin-top: auto; /* Push button to the bottom */
+            display: block;
+            width: 80%;
+            border: none; /* Removed border */
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #ff6f7d; /* Darker shade on hover */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Women's Fashion</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="mens.html">men's</a></li>
+                <li><a href="electronics.html">Electronics</a></li>
+                <li><a href="jewelry.html">Jewelry</a></li>
+                <li><a href="perfume.html">Perfume</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="hot-offers.html">Hot Offers</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Women's Collection</h2>
+        
+        <h3>Formal Wear</h3>
+        <div class="carousel">
+            <div class="carousel-inner">
+                <!-- Product Cards for Formal Wear -->
+                <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/formal_wear/dress.jpg" alt="Dress">
+                        <div class="product-title">Dress</div>
+                        <div class="product-price">₹3,499</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/formal_wear/Skrt.jpg" alt="Skirt">
+                        <div class="product-title">Skirt</div>
+                        <div class="product-price">₹2,999</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/formal_wear/Blazer.jpg" alt="Blazer">
+                        <div class="product-title">Blazer</div>
+                        <div class="product-price">₹8,299</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    </div>
+            <div class="carousel-item">
+            <div class="product-card">
+                <img src="assets/images/womens_image/formal_wear/Shirt.jpg" alt="Shirt">
+                <div class="product-title">Shirt</div>
+                <div class="product-price">₹2,999</div>
+                <button class="btn">Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/images/womens_image/formal_wear/Trou.jpg" alt="Trouser Set">
+                <div class="product-title">Trouser Set</div>
+                <div class="product-price">₹4,299</div>
+                <button class="btn">Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/images/womens_image/formal_wear/Trouser_Pant.jpg" alt="Trouser Pant">
+                <div class="product-title">Trouser Pant</div>
+                <div class="product-price">₹4,299</div>
+                <button class="btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+            <div class="carousel-controls">
+                <span class="carousel-control-prev" onclick="moveCarousel(this)">❮</span>
+                <span class="carousel-control-next" onclick="moveCarousel(this)">❯</span>
+            </div>
+        </div>
+
+        <h3>Casual Wear</h3>
+<div class="carousel">
+    <div class="carousel-inner">
+        <!-- Product Cards for Casual Wear -->
+        <div class="carousel-item">
+            <div class="product-card">
+                <img src="assets/images/womens_image/Casual_wear/Shirts.jpg" alt="Shirt">
+                <div class="product-title">Shirt</div>
+                <div class="product-price">₹599</div>
+                <button class="btn">Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/images/womens_image/Casual_wear/Jeans.jpg" alt="Jeans">
+                <div class="product-title">Jeans</div>
+                <div class="product-price">₹1,199</div>
+                <button class="btn">Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/images/womens_image/Casual_wear/short_dress.jpg" alt="Short Dress">
+                <div class="product-title">Short Dress</div>
+                <div class="product-price">₹1,799</div>
+                <button class="btn">Buy Now</button>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <div class="product-card">
+                <img src="assets/images/womens_image/Casual_wear/Baloon_kurta_set.jpg" alt="Baloon Kurta Set">
+                <div class="product-title">Baloon Kurta Set</div>
+                <div class="product-price">₹2,199</div>
+                <button class="btn">Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/images/womens_image/Casual_wear/co-ord set.jpg" alt="Co-Ord Set">
+                <div class="product-title">Co-Ord Set</div>
+                <div class="product-price">₹799</div>
+                <button class="btn">Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/images/womens_image/Casual_wear/Kurta_set.jpg" alt="Kurta Set">
+                <div class="product-title">Kurta Set</div>
+                <div class="product-price">₹1,699</div>
+                <button class="btn">Buy Now</button>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <div class="product-card">
+                <img src="assets/images/womens_image/Casual_wear/Kutrtis.jpg" alt="Kurtis">
+                <div class="product-title">Kurtis</div>
+                <div class="product-price">₹999</div>
+                <button class="btn">Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/images/womens_image/Casual_wear/Maxi_Dress.jpg" alt="Maxi Dress">
+                <div class="product-title">Maxi Dress</div>
+                <div class="product-price">₹3,999</div>
+                <button class="btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+    <div class="carousel-controls">
+        <span class="carousel-control-prev" onclick="moveCarousel(this)">❮</span>
+        <span class="carousel-control-next" onclick="moveCarousel(this)">❯</span>
+    </div>
+</div>
+        <h3>Perfume</h3>
+        <div class="carousel">
+            <div class="carousel-inner">
+                <!-- Product Cards for Perfumes -->
+                <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/Perfume/guccci.jpg" alt="Gucci">
+                        <div class="product-title">Gucci</div>
+                        <div class="product-price">₹1,799</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/Perfume/skinn.jpg" alt="SKINN">
+                        <div class="product-title">SKINN</div>
+                        <div class="product-price">₹999</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/Perfume/yardley.jpg" alt="YARDLEY">
+                        <div class="product-title">YARDLEY</div>
+                        <div class="product-price">₹799</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    </div>
+                    <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/Perfume/engage.jpg" alt="ENGAGE">
+                        <div class="product-title">ENGAGE</div>
+                        <div class="product-price">₹1,299</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/Perfume/renee" alt="RENEE">
+                        <div class="product-title">RENEE</div>
+                        <div class="product-price">₹1,799</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/Perfume/secret.jpg" alt="SECRET">
+                        <div class="product-title">SECRET</div>
+                        <div class="product-price">₹1,399</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    </div>
+                    <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/Perfume/Eva.jpg" alt="EVA">
+                        <div class="product-title">EVA</div>
+                        <div class="product-price">₹1,199</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/Perfume/Bellavita.jpg" alt="BELLA VITA">
+                        <div class="product-title">BELLA VITA</div>
+                        <div class="product-price">₹4,999</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <span class="carousel-control-prev" onclick="moveCarousel(this)">❮</span>
+                <span class="carousel-control-next" onclick="moveCarousel(this)">❯</span>
+            </div>
+        </div>
+
+        <h3>Cosmetics</h3>
+        <div class="carousel">
+            <div class="carousel-inner">
+                <!-- Product Cards for Cosmetics -->
+                <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/cosmetics/lipstick.jpeg" alt="Lipstick">
+                        <div class="product-title">Lipstick</div>
+                        <div class="product-price">₹599</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/cosmetics/blush.jpg" alt="Blush">
+                        <div class="product-title">Blush</div>
+                        <div class="product-price">₹299</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/cosmetics/eyeliner.jpg" alt="Eye-Liner">
+                        <div class="product-title">Eye-Liner</div>
+                        <div class="product-price">₹199</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    </div>
+
+                    <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/cosmetics/kajal.jpg" alt="Kajal">
+                        <div class="product-title">Kajal</div>
+                        <div class="product-price">₹159</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/cosmetics/liquidfoundation.jpg" alt="Liquid-Foundation">
+                        <div class="product-title">Liquid-Foundation</div>
+                        <div class="product-price">₹699</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/cosmetics/bbcream.jpg" alt="BB-Cream">
+                        <div class="product-title">BB-Cream</div>
+                        <div class="product-price">₹250</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    </div>
+
+                    <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/cosmetics/lip&cheektint.jpg" alt="Lip & Cheek Tint">
+                        <div class="product-title">Lip & Cheek Tint</div>
+                        <div class="product-price">₹399</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/cosmetics/mascara.jpg" alt="Mascara">
+                        <div class="product-title">Mascara</div>
+                        <div class="product-price">₹245</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/cosmetics/eyeshadowpallet.jpg" alt="EyeShadow-Pallet">
+                        <div class="product-title">EyeShadow-Pallet</div>
+                        <div class="product-price">₹799</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <span class="carousel-control-prev" onclick="moveCarousel(this)">❮</span>
+                <span class="carousel-control-next" onclick="moveCarousel(this)">❯</span>
+            </div>
+        </div>
+
+        <h3>Bags</h3>
+        <div class="carousel">
+            <div class="carousel-inner">
+                <!-- Product Cards for Bags -->
+                <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/Bags/handbag.jpg" alt="Handbag">
+                        <div class="product-title">Handbag</div>
+                        <div class="product-price">₹2,499</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/Bags/clutch.jpg" alt="Clutch">
+                        <div class="product-title">Clutch</div>
+                        <div class="product-price">₹1,499</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/Bags/party.jpg" alt="Party Bag">
+                        <div class="product-title">Party Bag</div>
+                        <div class="product-price">₹1,399</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    </div>
+
+                    <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/Bags/Shoulder.jpg" alt="Shoulder Bag">
+                        <div class="product-title">Shoulder Bag</div>
+                        <div class="product-price">₹1,999</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/Bags/toot.jpg" alt="Tote Bag">
+                        <div class="product-title">Tote Bag</div>
+                        <div class="product-price">₹699</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/womens_image/Bags/travel.jpg" alt="Travel Bag">
+                        <div class="product-title">Travel Bag</div>
+                        <div class="product-price">₹1,899</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <span class="carousel-control-prev" onclick="moveCarousel(this)">❮</span>
+                <span class="carousel-control-next" onclick="moveCarousel(this)">❯</span>
+            </div>
+        </div>
+
+
+
+        <script>
+                        const carousels = document.querySelectorAll('.carousel-inner');
+                   carousels.forEach((carousel) => {
+                          let currentIndex = 0;
+                         const items = carousel.querySelectorAll('.carousel-item');
+                           const totalItems = items.length;
+           
+                          function moveCarousel(direction) {
+                             currentIndex += direction;
+           
+                                if (currentIndex < 0) {
+                                currentIndex = totalItems - 1; // Go to the last item if index goes negative
+                           } else if (currentIndex >= totalItems) {
+                                   currentIndex = 0; // Go back to the first item
+                               }
+         
+                                carousel.style.transform = `translateX(-${currentIndex * 100}%)`;
+                          }
+                      // Attach event listeners to controls
+                    const prevButton = carousel.closest('.carousel').querySelector('.carousel-control-prev');
+                         const nextButton = carousel.closest('.carousel').querySelector('.carousel-control-next');
+        
+                    prevButton.addEventListener('click', () => moveCarousel(-1));
+                    nextButton.addEventListener('click', () => moveCarousel(1));
+          });
+             </script>
+        
+
+    </main>
+    <footer>
+        <p>&copy; Sanskruti's eCommerce Website</p>
+    </footer>
+</body>
+</html>

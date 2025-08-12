@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogs -Sanskruti's eCommerce Website</title>
+    <style>
+        /* Reset default margin and padding */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body and font style */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* Header styling */
+        header {
+            background-color: #c06e6e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 0 10px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.2rem;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main content */
+        main {
+            padding: 40px;
+            text-align: center;
+        }
+
+        main h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* Blog post container */
+        .blog-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 0 20px;
+        }
+
+        /* Individual blog item */
+        .blog-item {
+            position: relative;
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Image inside the blog item */
+        .blog-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        /* Hover effect on image */
+        .blog-item:hover img {
+            transform: scale(1.1); /* Slight zoom effect */
+        }
+
+        /* Blog text content */
+        .blog-item .content {
+            padding: 15px;
+        }
+
+        .blog-item h3 {
+            font-size: 1.8rem;
+            color: #c06e6e;
+            margin-bottom: 10px;
+        }
+
+        .blog-item p {
+            font-size: 1rem;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .blog-item a {
+            color: #c06e6e;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Hover effect for blog item */
+        .blog-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Footer style */
+        footer {
+            background-color: #c06e6e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        footer p {
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Blogs</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="mens.html">Men's</a></li>
+                <li><a href="womens.html">Women's</a></li>
+                <li><a href="electronics.html">Electronics</a></li>
+                <li><a href="jewelry.html">Jewelry</a></li>
+                <li><a href="perfume.html">Perfume</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="hot-offers.html">Hot Offers</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Latest Blogs</h2>
+        <div class="blog-container">
+            <!-- Blog 1 -->
+            <div class="blog-item">
+                <img src="assets/images/blogs/b1.jpg" alt="Blog">
+                <div class="content">
+                    <h3>Top 10 Gadgets You Need in 2025</h3>
+                    <p>Explore the most innovative gadgets that will revolutionize your daily life in 2025. From smart tech to cutting-edge electronics, find out what you should add to your shopping list!</p>
+                    <a href="https://techstartups.com/2025/01/07/ces-2025-here-are-the-10-most-impressive-reveals-of-ces-2025-so-far/">Read More</a>
+                </div>
+            </div>
+
+            <!-- Blog 2 -->
+            <div class="blog-item">
+                <img src="assets/images/blogs/b2.jpeg" alt="Blog">
+                <div class="content">
+                    <h3>Fashion Trends to Watch This Year</h3>
+                    <p>Stay ahead of the curve with the latest fashion trends for men and women. This year promises bold statements, comfortable wear, and sleek designs for every wardrobe.</p>
+                    <a href="https://fashionistavogue.com/2024/12/types-of-fashion-designing/">Read More</a>
+                </div>
+            </div>
+
+            <!-- Blog 3 -->
+            <div class="blog-item">
+                <img src="assets/images/blogs/b3.jpeg" alt="Blog">
+                <div class="content">
+                    <h3>How to Choose the Perfect Perfume</h3>
+                    <p>Choosing the right fragrance can be a challenge. In this blog, we help you navigate the world of perfumes and guide you to finding the perfect scent for your style.</p>
+                    <a href="https://parfumary.com/blogs/news/the-ultimate-guide-to-choosing-the-perfect-perfume-for-every-occasion">Read More</a>
+                </div>
+            </div>
+
+            <!-- Blog 4 -->
+            <div class="blog-item">
+                <img src="assets/images/blogs/b4.jpeg" alt="Blog">
+                <div class="content">
+                    <h3>Why Jewelry Makes the Perfect Gift</h3>
+                    <p>Jewelry is timeless. In this article, we explore why giving jewelry as a gift is always a good idea, whether for a special occasion or just because.</p>
+                    <a href="https://www.elevatedmagazines.com/single-post/why-jewelry-makes-the-perfect-gift-for-any-occasion">Read More</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; Sanskruti's eCommerce Website</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot Offers - eCommerce Website</title>
+    <style>
+        /* Reset default margin and padding */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body and font style */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* Header styling */
+        header {
+            background-color: #c06e6e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: rgb(9, 9, 9);
+            text-decoration: none;
+            font-size: 1.2rem;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main content */
+        main {
+            padding: 40px;
+            text-align: center;
+        }
+
+        main h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            font-weight: bold;
+            color: #c06e6e;
+        }
+
+        /* Hot offers list styling */
+        ul {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            justify-content: center;
+        }
+
+        ul li {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            font-size: 1.3rem;
+            color: #333;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Floating effect on hover */
+        ul li:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Image styling */
+        ul li img {
+            width: 130px; /* Increased image size */
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        ul li img:hover {
+            transform: scale(1.1);
+        }
+
+        /* Link styling */
+        ul li a {
+            text-decoration: none;
+            color: #c06e6e;
+            font-weight: bold;
+            flex-grow: 1;
+            font-size: 1.2rem;
+        }
+
+        /* Footer style */
+        footer {
+            background-color: #c06e6e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        footer p {
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Hot Offers</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="mens.html">Men's</a></li>
+                <li><a href="womens.html">Women's</a></li>
+                <li><a href="electronics.html">Electronics</a></li>
+                <li><a href="jewelry.html">Jewelry</a></li>
+                <li><a href="perfume.html">Perfume</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Current Hot Offers</h2>
+        <ul>
+            <li>
+                <img src="assets/images/offers/mens.png" alt="Men's Collection">
+                <a href="mens.html">45% off on Men's Collection</a>
+            </li>
+            <li>
+                <img src="assets/images/offers/per.png" alt="Perfume Offer">
+                <a href="perfume.html">Buy Any 2 Get 2 Free on Perfume</a>
+            </li>
+            <li>
+                <img src="assets/images/offers/ele.webp" alt="Electronics Offer">
+                <a href="electronics.html">50% off on Electronics</a>
+            </li>
+        </ul>
+    </main>
+    <footer>
+        <p>&copy; Sanskruti's eCommerce Website</p>
+    </footer>
+</body>
+</html>

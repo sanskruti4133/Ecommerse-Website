@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Men's Fashion - Sanskruti's eCommerce Website</title>
+    <style>
+        /* Additional styles for product cards and carousel */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #c06e6e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        h2, h3 {
+            text-align: center;
+            color:#c06e6e;
+            margin: 20px 0;
+        }
+        .carousel {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            margin: 20px auto;
+            max-width: 1200px; /* Limit the width of the carousel */
+        }
+        .carousel-inner {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+        .carousel-item {
+            min-width: 100%;
+            display: flex;
+            justify-content: space-around;
+            padding: 10px; /* Added padding for better spacing */
+        }
+        .carousel-controls {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+        }
+        .carousel-control-prev, .carousel-control-next {
+            background-color: #c06e6e;
+            color: white;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 50%;
+            transition: background-color 0.3s;
+        }
+        .carousel-control-prev:hover, .carousel-control-next:hover {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+        .product-card {
+            flex: 1 1 calc(30% - 20px); /* Adjusted for better spacing */
+            margin: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border: 1px solid #ddd;
+            padding: 16px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            background-color: white; /* Added background color */
+            transition: transform 0.3s;
+            height: 350px; /* Fixed height for uniformity */
+        }
+        .product-card img {
+            width: 100%;
+            height: 200px; /* Fixed height for images */
+            object-fit: cover; /* Ensures images cover the area without distortion */
+            border-radius: 8px;
+        }
+        .product-title {
+            font-size: 1.5rem;
+            margin: 10px 0;
+            text-align: center;
+        }
+        .product-price {
+            font-size: 1.2rem;
+            color: #ff8f9c;
+            margin: 8px 0;
+        }
+        .btn {
+            background-color: #ff8f9c;
+            border-radius: 20px;
+            text-align: center;
+            padding: .5rem;
+            color: white;
+            text-transform: capitalize;
+            font-size: 1.2rem;
+            cursor: pointer;
+            margin-top: auto; /* Push button to the bottom */
+            display: block;
+            width: 80%;
+            border: none; /* Removed border */
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #ff6f7d; /* Darker shadeon hover */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Men's Fashion</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href ="categories.html">Categories</a></li>
+                <li><a href="womens.html">Women's</a></li>
+                <li><a href="electronics.html">Electronics</a></li>
+                <li><a href="jewelry.html">Jewelry</a></li>
+                <li><a href="perfume.html">Perfume</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="hot-offers.html">Hot Offers</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Men's Collection</h2>
+        <h3>Formal Wear</h3>
+        <div class="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Formal Wear/Suit.jpg" alt="Suits">
+                        <div class="product-title">Suits</div>
+                        <div class="product-price">₹5,999</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Formal Wear/Blazer.jpg" alt="Blazers">
+                        <div class="product-title">Blazers</div>
+                        <div class="product-price">₹3,499</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Formal Wear/Formal Pant.jpg" alt="Formal Pant">
+                        <div class="product-title">Formal Pant</div>
+                        <div class="product-price">₹1,999</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Formal Wear/Formal Shirt.jpg" alt="Formal Shirt">
+                        <div class="product-title">Formal Shirt</div>
+                        <div class="product-price">₹1,699</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Formal Wear/Slim Shirt.jpg" alt="Slim Fit-Shirt">
+                        <div class="product-title">Slim Fit-Shirt</div>
+                        <div class="product-price">₹859</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Formal Wear/relaxed fit Trouser.jpg" alt="Relaxed Fit-Trouser">
+                        <div class="product-title">Relaxed Fit-Trouser</div>
+                        <div class="product-price">₹499</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <span class="carousel-control-prev" onclick="moveCarousel(this)">❮</span>
+                <span class="carousel-control-next" onclick="moveCarousel(this)">❯</span>
+            </div>
+        </div>
+
+        <h3>Sport Wear</h3>
+        <div class="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Sport Wear/T-shirt.jpg" alt="Sport T-shirts">
+                        <div class="product-title">Sport T-shirts</div>
+                        <div class="product-price">₹299</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Sport Wear/Track_pant.jpg" alt="Track Pants">
+                        <div class="product-title">Track Pants</div>
+                        <div class="product-price">₹499</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Sport Wear/shoes.jpg" alt="Sport Shoes">
+                        <div class="product-title">Sport Shoes</div>
+                        <div class="product-price">₹5,999</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Sport Wear/short.jpg" alt="Shorts">
+                        <div class="product-title">Shorts</div>
+                        <div class="product-price">₹1,699</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Sport Wear/Track_suit.jpg" alt="Track Suit">
+                        <div class="product-title">Track Suit</div>
+                        <div class="product-price">₹999</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <span class="carousel-control-prev" onclick="moveCarousel(this)">❮</span>
+                <span class="carousel-control-next" onclick="moveCarousel(this)">❯</span>
+            </div>
+        </div>
+
+        <h3>Jackets</h3>
+        <div class="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Jackets/leather.jpg" alt="Leather Jackets">
+                        <div class="product-title">Leather Jackets</div>
+                        <div class="product-price">₹7,999</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Jackets/Bo.jpg" alt="Bomber Jackets">
+                        <div class="product-title">Bomber Jackets</div>
+                        <div class="product-price">₹4,999</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Jackets/puffer.jpg" alt="Puffer Jackets">
+                        <div class="product-title">Puffer Jackets</div>
+                        <div class="product-price">₹4,999</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Jackets/winter.jpg" alt="Winter Jackets">
+                        <div class="product-title">Winter Jackets</div>
+                        <div class="product-price">₹4,999</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Jackets/Gym.jpg" alt="Gym Jackets">
+                        <div class="product-title">Gym Jackets</div>
+                        <div class="product-price">₹4,999</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <span class="carousel-control-prev" onclick="moveCarousel(this)">❮</span>
+                <span class="carousel-control-next" onclick="moveCarousel(this)">❯</span>
+            </div>
+        </div>
+
+        <h3>Sunglasses</h3>
+        <div class="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Sunglasses/Butterfly_Eye.jpg" alt="Butterfly_Eye">
+                        <div class="product-title">Butterfly_Eye</div>
+                        <div class="product-price">₹1,999</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Sunglasses/Cat_Eye.jpg" alt="Cat_Eye">
+                        <div class="product-title">Cat_Eye</div>
+                        <div class="product-price">₹1,499</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Sunglasses/Diamond_Eye.jpg" alt="Diamond">
+                        <div class="product-title">Diamond</div>
+                        <div class="product-price">₹1,399</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </ ```html
+                </div>
+                <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Sunglasses/Flame.jpg" alt="Flame">
+                        <div class="product-title">Flame</div>
+                        <div class="product-price">₹499</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Sunglasses/Flower.jpg" alt="Flower">
+                        <div class="product-title">Flower</div>
+                        <div class="product-price">₹1,299</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Sunglasses/Heart.jpg" alt="Heart">
+                        <div class="product-title">Heart</div>
+                        <div class="product-price">₹1,899</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="product-card">
+                        <img src="assets/images/mens_image/Sunglasses/Hexagonal.jpg" alt="Hexagonal">
+                        <div class="product-title">Hexagonal</div>
+                        <div class="product-price">₹1,899</div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <span class="carousel-control-prev" onclick="moveCarousel(this)">❮</span>
+                <span class="carousel-control-next" onclick="moveCarousel(this)">❯</span>
+            </div>
+        </div>
+        
+        <script>
+          const carousels = document.querySelectorAll('.carousel-inner');
+          carousels.forEach((carousel, index) => {
+              let currentIndex = 0;
+              const items = carousel.querySelectorAll('.carousel-item');
+              const totalItems = items.length;
+
+              function moveCarousel(direction) {
+                  currentIndex += direction;
+                  if (currentIndex < 0) {
+                      currentIndex = totalItems - 1; // Go to the last item if index goes negative
+                  } else if (currentIndex >= totalItems) {
+                      currentIndex = 0; // Go back to the first item
+                  }
+                  carousel.style.transform = `translateX(-${currentIndex * 100}%)`;
+              }
+
+              // Attach event listeners to controls
+              const prevButton = document.querySelectorAll('.carousel-control-prev')[index];
+              const nextButton = document.querySelectorAll('.carousel-control-next')[index];
+              prevButton.addEventListener('click', () => moveCarousel(-1));
+              nextButton.addEventListener('click', () => moveCarousel(1));
+          });
+        </script>
+        
+    </main>
+    <footer>
+        <p>&copy; Sanskruti's eCommerce Website</p>
+    </footer>
+</body>
+</html>

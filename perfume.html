@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfume -Sanskruti's eCommerce Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/css/bootstrap.min.css">
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            color: #c06e6e;
+            line-height: 1.6;
+        }
+
+       /* Header Styles */
+header {
+    background-color: #c06e6e;
+    color: rgb(24, 23, 23);
+    padding: 20px 0;
+    display: flex; /* Flexbox layout */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+}
+
+header .logo h1 {
+    margin: 0; /* Remove default margin */
+}
+
+header .logo h1 a {
+    text-decoration: none;
+    color: rgb(5, 5, 5);
+    font-size: 32px;
+    font-weight: bold;
+}
+
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #ff6347;
+        }
+
+        /* Main Content Section */
+        main {
+            padding: 30px 20px;
+        }
+
+        .product-category h2 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        /* Price Styling */
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ff6347; /* Tomato color */
+    margin-top: 10px;
+}
+
+        /* Carousel Styles */
+        .carousel-item {
+            display: flex;
+            justify-content: center;
+        }
+
+        .category-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        .category-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px #c06e6e;
+            width: 250px;
+            text-align: center;
+            padding: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .category-card:hover {
+            transform: scale(1.05);
+        }
+
+        .category-card img {
+            width: 100%;
+            height: 300px; /* Fixed height for uniformity */
+            object-fit: cover; /* Maintain aspect ratio and cover the area */
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .category-card p {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .category-card a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #c06e6e;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        footer a {
+            color: #ff6347;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: white;
+        }
+
+        .footer-content p {
+            margin: 10px 0;
+        }
+
+        /* Media Queries for Responsiveness */
+        @media (max-width: 768px) {
+            .category-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="logo">
+            <h1><a href="index.html">Perfume</a></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="mens.html">Men's</a></li>
+                <li><a href="womens.html">Women's</a></li>
+                <li><a href="electronics.html">Electronics</a></li>
+                <li><a href="jewelry.html">Jewelry</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="hot-offers.html">Hot Offers</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+<main>
+    <section class="product-category">
+        <h2>Perfume Collection</h2>
+
+        <!-- Carousel Section -->
+        <div id="perfumeCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <!-- Men's Perfume -->
+                <div class="carousel-item active">
+                    <div class="category-container">
+                        <div class="category-card">
+                            <a href="#">
+                                <img src="assets/images/perfumes/mens1.jpg" alt="Bella Vita-Mens">
+                                <p>Bella Vita-Mens</p>
+                                <p class="price">₹459.99</p> <!-- Price for Bella Vita-Mens -->
+                            </a>
+                        </div>
+                        <div class="category-card">
+                            <a href="#">
+                                <img src="assets/images/perfumes/mens2.jpg" alt="Park Avenue-Mens">
+                                <p>Park Avenue-Mens</p>
+                                <p class="price">₹839.99</p> <!-- Price for Park Avenue-Mens -->
+                            </a>
+                        </div>
+                        <div class="category-card">
+                            <a href="#">
+                                <img src="assets/images/perfumes/mens3.jpg" alt="Wild Stone-Mens">
+                                <p>Wild Stone-Mens</p>
+                                <p class="price">₹629.99</p> <!-- Price for Wild Stone-Mens -->
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Women's Perfume -->
+                <div class="carousel-item">
+                    <div class="category-container">
+                        <div class="category-card">
+                            <a href="#">
+                                <img src="assets/images/perfumes/womens1.jpg" alt="Embark-Women">
+                                <p>Embark-Women</p>
+                                <p class="price">₹949.99</p> <!-- Price for Embark-Women -->
+                            </a>
+                        </div>
+                        <div class="category-card">
+                            <a href="#">
+                                <img src="assets/images/perfumes/women2.jpg" alt="Bella Vita-Women">
+                                <p>Bella Vita-Women</p>
+                                <p class="price">₹1,243.99</p> <!-- Price for Bella Vita-Women -->
+                            </a>
+                        </div>
+                        <div class="category-card">
+                            <a href="#">
+                                <img src="assets/images/perfumes/women3.jpg" alt="SKINN-Women">
+                                <p>SKINN-Women</p>
+                                <p class="price">₹655.99</p> <!-- Price for SKINN-Women -->
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Unisex Perfume -->
+                <div class="carousel-item">
+                    <div class="category-container">
+                        <div class="category-card">
+                            <a href="#">
+                                <img src="assets/images/perfumes/uni-1.jpg" alt="Bella Vita-Unisex">
+                                <p>Bella Vita-Unisex</p>
+                                <p class="price">₹442.99</p> <!-- Price for Bella Vita-Unisex -->
+                            </a>
+                        </div>
+                        <div class="category-card">
+                            <a href="#">
+                                <img src="assets/images/perfumes/uni2.jpg" alt="Fraganote Devil’s Berry-Unisex">
+                                <p>Fraganote Devil’s Berry-Unisex</p>
+                                <p class="price">₹648.99</p> <!-- Price for Fraganote Devil’s Berry-Unisex -->
+                            </a>
+                        </div>
+                        <div class="category-card">
+                            <a href="#">
+                                <img src="assets/images/perfumes/uni3.jpg" alt="Moody-Unisex">
+                                <p>Moody-Unisex</p>
+                                <p class="price">₹839.99</p> <!-- Price for Moody-Unisex -->
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#perfumeCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#perfumeCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+</main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; Sanskruti's eCommerce Website</p>
+    </footer>
+
+    <!-- Bootstrap 5 JS and Popper -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
